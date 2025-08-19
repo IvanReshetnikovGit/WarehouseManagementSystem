@@ -10,4 +10,8 @@
   <ItemGroup>
       <ProjectReference Include="..\WMS.Domain\WMS.Domain.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.19" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.19" />
+  </ItemGroup>
 </Project>
